@@ -81,7 +81,38 @@ Merging these figures and including a raw manufactured PCB matrix (~$2.00 CAD), 
 
 > 💡 **The Maker's Reality Check:** Even when adding a high-quality 16GB MicroSD card (~$6.00 CAD) and structural hardware/standoffs to the premium formula, the complete kit easily sits comfortably **below the original $25.00 CAD target ceiling**. This leaves ample headroom for spare parts and classroom logistics.
 
+---
 
+## 📋 Detailed Bill of Materials (BOM)
 
+For reference during assembly, here is the complete checklist of the 37 onboard components with their specific manufacturers' designators and footprints:
+
+| Designator | Quantity | Component Name / Description | Package / Size |
+| :--- | :---: | :--- | :--- |
+| **3V3, 5V** | 2 | SMD LED 0805 | LED0805 |
+| **BTN1, BTN2, BTN3** | 3 | TC-1102-A-J-R (Push-buttons) | SW-TH_4P-L6.0-W6.0-P4.50-LS6.5 |
+| **BUZ** | 1 | BUZZER_12X9.5RM6.5 | BUZ-TH_BD12.0-P6.50-D0.6_SEA-1285F |
+| **C1, C2, C3** | 3 | 10nf Capacitor | C0805 |
+| **C4, C15** | 2 | 100uF Capacitor | CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD |
+| **D1** | 1 | MBR120LSFT (Schottky Protection Diode) | DO-214AC_L4.3-W2.7-LS5.3-RD |
+| **FUSE1** | 1 | Resettable Fuse 800mA | F1206 |
+| **H1** | 1 | Pin Header-2.54 (IO Extension Header) | HDR-TH_14P-P2.54-V-M |
+| **I2C-1, I2C-2** | 2 | I2C expansion connectors | CONN-XH2.54-4PIN |
+| **NEOPIXEL** | 1 | Pin Header-2.54 (Addressable LED output) | HDR-TH_3P-P2.54-V-M-1 |
+| **P1** | 1 | SSD1306 OLED Header footprint | HDR-4X1/2.54 |
+| **R1, R5, R6, R13** | 4 | 2k Resistor | R0805 |
+| **R2** | 1 | 270r Resistor | R0805 |
+| **R3, R4, R10** | 3 | 10k Resistor | R0805 |
+| **R7, R8, R9** | 3 | 1k Resistor | R0805 |
+| **R11, R12** | 2 | 5.1k Resistor | R0805 |
+| **RESET** | 1 | SMD switch 3x6x2.5mm | SW-SMD_L6.0-W3.6-LS8.0 |
+| **RX** | 1 | SMD LED 0805 (UART Activity) | LED0805-RD_BLUE |
+| **TX** | 1 | SMD LED 0805 (UART Activity) | LED0805-RD_BLUE |
+| **U1** | 2 | Female Header-2.54 (Main Socket for Pi Pico) | HDR-F_2.54_1X20P |
+| **U5** | 1 | CAT24CxxxWI-G (I2C Configuration EEPROM) | SOIC-8 |
+| **U6** | 1 | SD_CARD_TF (MicroSD Slot) | MICRO-USB-SMD_MICRO-SD |
+| **U7** | 2 | Comm_MODULE Socket expansion | - |
+| **UART** | 2 | Female Header-2.54 (Debugging Serial Port) | HDR-TH_HDR-M_2.54_1X6P |
+| **USB-C** | 1 | HX TYPE-C 6P QTWT (Power Input) | TYPE-C-SMD_USB-TYPE-C-007 |
 
 ---
