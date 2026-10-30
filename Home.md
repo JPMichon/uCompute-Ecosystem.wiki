@@ -33,10 +33,10 @@ One of the greatest strengths of the uCompute framework is its **backwards and c
 ## 📖 What You Will Find in This Wiki
 
 This hub compiles comprehensive hardware and software guidelines, including:
-1.  [Hardware Assembly Guide:](https://github.com/JPMichon/uCompute-Ecosystem/wiki/UcomputeJr%E2%80%90Assembly-Guide)
-2.  **Pinout & Memory Maps:** Comprehensive lookup tables detailing GPIO configurations and shared I2C addresses across all revisions.
+1.  [BOM & COSTING:](https://github.com/JPMichon/uCompute-Ecosystem/wiki/UcomputeJr%E2%80%90Assembly-Guide)
+2.  **Coding:** Comprehensive lookup tables detailing GPIO configurations and shared I2C addresses across all revisions.
 3.  **uComputeOS Deployment:** Setup guides for MicroPython firmwares, compiling network drivers (W5500), managing standalone automated boots (`main.py`), and configuring AI Coding Assistant profiles (ChatGPT/Claude prompts) optimized with the exact board pinouts.
-4.  **Community & Learning Resources:** Sample codes (`testcode/`), retro games, and step-by-step entry pathways matching official Raspberry Pi foundation tutorials.
+4.  **Sample codes:** Sample codes (`testcode/`), retro games, and step-by-step entry pathways matching official Raspberry Pi foundation tutorials.
 
 ---
 
