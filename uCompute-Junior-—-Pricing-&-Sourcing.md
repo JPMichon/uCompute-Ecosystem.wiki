@@ -1,8 +1,9 @@
 # 🎓 uCompute Junior — Educational & Assembly Guide
 
-The **uCompute Junior** is an accessible, stripped-down variant of the main uCompute development platform. Adopting a **"Bring Your Own Pico" framework**, it completely eliminates the need to solder complex surface-mount integrated circuits (like the raw QFN RP2040 chip). 
+The **uCompute Junior** is an accessible variant of the main uCompute development platform. Adopting a **"Bring Your Own Pico" framework**, it completely eliminates the need to solder complex surface-mount integrated circuits (like the raw QFN RP2040 chip). 
 
-By welcoming a standard pre-assembled Raspberry Pi Pico board, it serves as the perfect hardware gateway for schools, high schools, Fablabs, and hobbyists taking their first steps into embedded electronics.
+The entire project is driven by Open Hardware values and shared under the **CC BY-NC-SA 4.0** license. Since all manufacturing files (Gerbers, schematics) are freely accessible, schools and Fablabs can order, modify, or locally produce their own boards at a minimal cost, fostering total technological autonomy and frictionless knowledge sharing without budget constraints. It serves as the perfect hardware gateway for schools, high schools, Fablabs, and hobbyists taking their first steps into embedded electronics.
+
 
 💵 **Budget-Friendly:** With an estimated cost around **$20 CAD** per board (including PCB, Pi Pico, and screen), it is the perfect low-cost solution to equip an entire classroom or Fablab.
 
@@ -13,6 +14,8 @@ By welcoming a standard pre-assembled Raspberry Pi Pico board, it serves as the 
 
 > [!NOTE]
 > If you are a beginner and have never ordered printed circuit boards before, you should know that there are many online platforms available. Personally, I use JLCPCB's services. If you want to test their website, you can use my referral link: **[JLCPCB](https://jlcpcb.com/?from=REDLD)**. This will allow you to get discount coupons for your first prints, while offering me credits to support and finance my future projects. Of course, you are under no obligation to do so, but it is an excellent way to give the channel a helping hand!
+
+> 💡 **Batch Ordering Tip:** When ordering from JLCPCB, keep in mind that the minimum manufacturing quantity is **5 boards**, and there is very little to no price difference if you bump the quantity up to **10 boards**. The fixed setup costs mean that ordering 10 units costs almost the same as ordering 5. This makes group purchasing incredibly attractive for classrooms, clubs, or Fablabs, as you can split the international shipping fees and drive the cost-per-student down to its absolute minimum.
 
 ---
 
