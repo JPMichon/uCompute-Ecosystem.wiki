@@ -5,9 +5,13 @@ Understanding how power flows between the **Main USB-C port**, the **Raspberry P
 ---
 
 ### 🟢 1. The NeoPixel Power Constraint (USB-C Mandate)
-The **NEOPIXEL** addressable LED header requires a stable **5V rail** to drive the WS2812B data protocol and lighting chips correctly. 
-* **The Rule:** This 5V line on the NeoPixel connector is tied directly to the onboard **Type-C USB port connector**. 
-* **The Pitfall:** If you only power the system by plugging a USB cable into the Raspberry Pi Pico's micro-USB/Type-C port, the NeoPixel connector **will not receive power**. To light up your addressable LED strips, you must feed power through the main board's USB-C port.
+The **NEOPIXEL** addressable LED header requires a stable **5V rail** to drive the WS2812B data protocol and lighting chips correctly. Because addressable LED strips can draw a high amount of current when multiple LEDs are lit up, this line has strict power infrastructure routing.
+
+* **The Rule:** This 5V line on the NeoPixel connector is tied directly to the onboard **Type-C USB port connector** and is protected directly by the onboard **800mA resettable fuse (FUSE)**. 
+* **The Pitfall:** If you only power the system by plugging a USB cable into the Raspberry Pi Pico's micro-USB/Type-C port, the NeoPixel connector **will not receive power**. To light up your addressable LED strips, you must feed power through the main board's USB-C port to benefit from both the high current path and the integrated safety fuse protection.
+
+
+<img width="365" height="508" alt="image" src="https://github.com/user-attachments/assets/34b36a0a-3eb5-4863-95ff-5b1f09dd7c4b" />
 
 ---
 
@@ -25,6 +29,9 @@ Thanks to an interlocking dual-diode protection framework, **both USB lines can 
 
 1. **Onboard Protection (D1):** Your PCB integrates a high-efficiency Schottky isolation diode (**D1 - MBR120LSFT**). This diode acts as a one-way electrical valve, allowing external power to enter but strictly blocking any current from backing up into the computer's USB port if alternative power is introduced.
 2. **Raspberry Pi Pico Native Protection:** The official Raspberry Pi Pico board houses its own internal silicon protection circuit (traditionally a Schottky diode or a smart P-channel MOSFET routing logic on the `VSYS` / `VBUS` lines). 
+
+<img width="545" height="599" alt="image" src="https://github.com/user-attachments/assets/0ebc4461-d852-44b0-ab8d-70738acf9195" />
+
 
 ### 🔄 Dynamic Power Sourcing Behavior
 Because both protection systems live in harmony, the hardware automatically handles power routing on the fly:
