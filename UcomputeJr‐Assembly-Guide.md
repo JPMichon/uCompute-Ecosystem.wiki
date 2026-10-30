@@ -51,4 +51,37 @@ The table below provides a unified, realistic estimation of the components requi
 | **User Inputs & Acoustics**| 4 | BUZ, BTN1, BTN2, BTN3, RESET | $1.10 | **$0.45** | Any Online Component Vendor / DigiKey |
 | **📦 TOTAL BOARD MATERIAL** | **37** | *Fully populated PCB (excluding Pico / Screen / Raw Board)* | **~$10.20 CAD** | **~$3.60 CAD** | *~65% direct cost reduction in volume* |
 
+### 💡 Sourcing and Assembly Tips
+* **Regrouping PCB orders:** When manufacturing your raw PCBs via JLCPCB or PCBWay, combine your shopping cart items to minimize international shipping overhead.
+* **Component Selection:** Sourcing from platforms like AliExpress (via *Choice* bundle delivery options) keeps the raw kit cost highly affordable for school workshops, bringing the target cost-per-student down to roughly **$25 CAD**.
+* **✂️ Smart Pin Header Sourcing (The Maker's Hack):** Instead of ordering specific sizes for every single male pin header configuration on the board (**H1**, **UART**, and **NEOPIXEL**), it is highly recommended and cheaper to buy standard **20-pin** or **40-pin breakable male pin header strips**. You can easily snap or cut them with flush cutters to the exact length required for each slot. This drastically simplifies your inventory management in classrooms and Fablabs.
+
+## 📺 Core Components & Displays Cost Breakdown
+
+To fully complete your budget projection, the table below outlines the costs for the core processing unit and the two interchangeable display options. This allows you to tailor the final kit price depending on whether a classroom focuses on low-cost monochrome terminal text or rich color GUI development.
+
+### 💸 Core Units & Display Panels (Prices in CAD)
+
+| Component / Part | Qty | Description & Use Case | Unit Cost (1 Unit / Retail) | Unit Cost (50+ Volume Bulk) | Primary Sourcing Channel |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| **Raspberry Pi Pico (Vanilla)** | 1 | Pre-assembled dual-core RP2040 board (no Wi-Fi), headers unpopulated. | $6.50 - $8.00 | **$5.00 - $5.50** | Official Pi Distributors (BuyPi / DigiKey) |
+| **ST7789 SPI Color TFT** | 1 | 1.3" IPS Panel (240x240 pixels). Native option for full uComputeOS graphical experience. | $7.50 - $10.00 | **$3.50 - $4.50** | AliExpress (Choice Bundle) / LCSC |
+| **SSD1306 I2C OLED** | 1 | 0.96" Monochrome Panel (128x64 pixels). Low-cost, low-power option for entry-level code. | $4.50 - $6.00 | **$1.80 - $2.30** | AliExpress / Any Bulk Retailer |
+
+---
+
+### 🧮 Final Estimated Kit Formulas (Target: ~$25 CAD)
+
+Merging these figures and including a raw manufactured PCB matrix (~$2.00 CAD), the total cost of Ownership is.
+
+*   **Option A: The Premium Color Framework (uComputeOS Native)**
+    `$3.60 (Components) + $2.00 (PCB) + $5.25 (Pico) + $4.00 (ST7789 Color TFT) = ~$14.85 CAD total per kit.`
+*   **Option B: The Ultra-Budget Monochrome Terminal**
+    `$3.60 (Components) + $2.00 (PCB) + $5.25 (Pico) + $2.05 (SSD1306 OLED) = ~$12.90 CAD total per kit.`
+
+> 💡 **The Maker's Reality Check:** Even when adding a high-quality 16GB MicroSD card (~$6.00 CAD) and structural hardware/standoffs to the premium formula, the complete kit easily sits comfortably **below the original $25.00 CAD target ceiling**. This leaves ample headroom for spare parts and classroom logistics.
+
+
+
+
 ---
