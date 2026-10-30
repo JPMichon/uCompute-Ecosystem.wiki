@@ -38,17 +38,17 @@ The table below provides a unified, realistic estimation of the components requi
 
 | Component Category | Qty | Repères (Designators) | Unit Cost (1 Kit) | Unit Cost (50 Kit Batch) | Primary Supply Chain Channel |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **Resistors** | 13 | R1, R2, R5, R6, R7, R8, R9, R10, R11, R12, R13 (0805 1% or 5%) | $1.30 | **$0.10** | North American Distributors (DigiKey/Mouser) |
-| **Decoupling Capacitors** | 3 | C1, C2, C3 (10nF 0805) | $0.45 | **$0.06** | North American Distributors (DigiKey/Mouser) |
-| **Capacitors**| 2 | C4, C15 (100uF SMT, Tantalum/Elec) | $1.20 | **$0.40** | Industrial Suppliers (LCSC / DigiKey) |
-| **Fuse** | 2 | D1 (MBR120LSFT Schottky) & FUSE (800mA 1206) | $1.20 | **$0.40** | Industrial Suppliers (LCSC / DigiKey) |
-| **Leds** | 4 | 3V3, 5V, RX, TX (SMD LED 0805) 2xRED 2XGREEN | $0.80 | **$0.20** | Any Online Component Vendor |
-| **I2C Non-Volatile Storage**| 1 | U5 (CAT24CxxxWI-G, SOIC-8 EEPROM) | $0.60 | **$0.42** | North American Distributors (DigiKey) |
-| **Power Input Interface** | 1 | USB-C (HX TYPE-C 6P QTWT, SMT Power-Only) | $0.65 | **$0.35** | Industrial Suppliers (LCSC - `C18357552`) |
-| **Extended Storage Slot** | 1 | U6 (SD_CARD_TF, Micro-SD Push-Pull SMT) | $1.20 | **$0.50** | Industrial Suppliers (LCSC / Attend) |
-| **Inter-Chip Local Buses** | 2 | I2C-1, I2C-2 (Right-Angle Conn-XH2.54-4PIN) | $0.30 | **$0.12** | Any Online Component Vendor / LCSC |
-| **Pin Headers**| 4 | U1 (2x20P Pi Pico), UART (2x6P Female 2.54) | $1.40 | **$0.60** | Any Online Component Vendor (Sécables) |
-| **User Inputs & Acoustics**| 4 | BUZ, BTN1, BTN2, BTN3, RESET | $1.10 | **$0.45** | Any Online Component Vendor / DigiKey |
+| **Resistors** | 13 | R1, R2, R5, R6, R7, R8, R9, R10, R11, R12, R13 (0805 1% or 5%) | $1.30 | **$0.10** | AliExpress / Any Bulk Retailer |
+| **Decoupling Capacitors** | 3 | C1, C2, C3 (10nF 0805) | $0.45 | **$0.06** | AliExpress / Any Bulk Retailer |
+| **Capacitors**| 2 | C4, C15 (100uF SMT, Tantalum/Elec) | $1.20 | **$0.40** | AliExpress / Any Bulk Retailer |
+| **Fuse** | 2 | D1 (MBR120LSFT Schottky) & FUSE (800mA 1206) | $1.20 | **$0.40** | AliExpress / Any Bulk Retailer |
+| **Leds** | 4 | 3V3, 5V, RX, TX (SMD LED 0805) 2xRED 2XGREEN | $0.80 | **$0.20** | AliExpress / Any Bulk Retailer |
+| **I2C Non-Volatile Storage**| 1 | U5 (CAT24CxxxWI-G, SOIC-8 EEPROM) | $0.60 | **$0.42** | AliExpress / Any Bulk Retailer |
+| **Power Input Interface** | 1 | USB-C (HX TYPE-C 6P QTWT, SMT Power-Only) | $0.65 | **$0.35** | AliExpress / Any Bulk Retailer |
+| **Extended Storage Slot** | 1 | U6 (SD_CARD_TF, Micro-SD Push-Pull SMT) | $1.20 | **$0.50** | AliExpress / Any Bulk Retailer|
+| **Inter-Chip Local Buses** | 2 | I2C-1, I2C-2 (Right-Angle Conn-XH2.54-4PIN) | $0.30 | **$0.12** | AliExpress / Any Bulk Retailer |
+| **Pin Headers**| 4 | U1 (2x20P Pi Pico), UART (2x6P Female 2.54) | $1.40 | **$0.60** | AliExpress / Any Bulk Retailer |
+| **User Inputs & Acoustics**| 4 | BUZ, BTN1, BTN2, BTN3, RESET | $1.10 | **$0.45** | AliExpress / Any Bulk Retailer |
 | **📦 TOTAL BOARD MATERIAL** | **37** | *Fully populated PCB (excluding Pico / Screen / Raw Board)* | **~$10.20 CAD** | **~$3.60 CAD** | *~65% direct cost reduction in volume* |
 
 ### 💡 Sourcing and Assembly Tips
