@@ -1,4 +1,4 @@
-# 📐 Analog Resistor Ladder Button Interface
+# 📐 Buttons Interface
 
 To reduce physical component sizes and save highly valuable digital GPIO pins on the Raspberry Pi Pico microcontroller, the **uCompute Junior** implements a classic embedded hardware optimization trick: a **multi-button analog resistor ladder scale**.
 
