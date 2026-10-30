@@ -16,6 +16,11 @@ The ecosystem shares a common hardware DNA and is built around **uComputeOS** (a
 *   **🤖 [uCompute Rover](https://github.com/uCompute_Rover):** A modular 4WD robotic platform driven by the uCompute core. It interfaces seamlessly with dual bridge motor drivers, ultrasonic sensors, time-of-flight lasers, and GPS modules for both RC-controlled and 100% autonomous navigation.
 *   **🕹️ [RetroPico (v1.x)](https://github.com/RetroPico_V1.x):** A pocket-sized (60mm x 45mm) retro-gaming and vintage video emulation motherboard. Features a native analog VGA output (configurable monochrome/3-bit RGB), audio buzzer, and full USB-Host support to connect standard keyboards or gamepads.
 
+### 🤖 [uCompute Rover & RaspiHAT](https://github.com/JPMichon/uCompute_Rover)
+A modular 4WD robotic platform driven by the uCompute core or an upgraded Raspberry Pi. It interfaces seamlessly with dual bridge motor drivers, ultrasonic sensors, time-of-flight lasers, and GPS modules for both RC-controlled and 100% autonomous navigation.
+
+*   **SBC Processing Upgrade:** Includes the **RaspiHAT expansion**, allowing creators to replace the microcontrôleur core with a full **Raspberry Pi (3B+)** running Python 3. This opens up heavy compute capabilities (PiCam video streaming, thermal matrix processing, and advanced navigation).
+
 ---
 
 ## 🔌 Shared Modular Architecture & Add-ons
