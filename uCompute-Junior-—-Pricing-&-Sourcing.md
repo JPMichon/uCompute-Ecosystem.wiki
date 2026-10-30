@@ -36,7 +36,7 @@ Unlike industrialized boards, every design choice on the uCompute Junior was mad
 
 *   **Comfortable 0805 Footprints:** The smallest discrete components (resistors and capacitors) use the **0805 metric format**. This size is ideal for learning hand-soldering, as components are clearly visible and easy to manipulate using standard tweezers.
 *   **No Complex Hot-Air Tools Required:** The board eliminates micro-components with hidden or microscopic pins (like QFN or BGA packages). A traditional soldering iron with a fine tip and good quality solder wire is all you need to bring the board to life in under an hour.
-*   **Budget-Friendly STEM:** With an estimated cost of around **\$25 CAD (~17€)** per complete kit (including the raw PCB, a vanilla Pi Pico, and the screen), schools can equip an entire classroom on a highly contained budget.
+*   **Budget-Friendly STEM:** With an estimated cost of around **\$20 CAD (~15€)** per complete kit (including the raw PCB, a vanilla Pi Pico, and the screen), schools can equip an entire classroom on a highly contained budget.
 
 ---
 ---
