@@ -66,7 +66,7 @@ The table below provides a unified, realistic estimation of the components requi
 
 ### 💡 Sourcing and Assembly Tips
 * **Regrouping PCB orders:** When manufacturing your raw PCBs via JLCPCB or PCBWay, combine your shopping cart items to minimize international shipping overhead.
-* **Component Selection:** Sourcing from platforms like AliExpress (via *Choice* bundle delivery options) keeps the raw kit cost highly affordable for school workshops, bringing the target cost-per-student down to roughly **$25 CAD**.
+* **Component Selection:** Sourcing from platforms like AliExpress (via *Choice* bundle delivery options) keeps the raw kit cost highly affordable for school workshops, bringing the target cost-per-student down to roughly **$20 CAD**.
 * **✂️ Smart Pin Header Sourcing (The Maker's Hack):** Instead of ordering specific sizes for every single male pin header configuration on the board (**H1**, **UART**, and **NEOPIXEL**), it is highly recommended and cheaper to buy standard **20-pin** or **40-pin breakable male pin header strips**. You can easily snap or cut them with flush cutters to the exact length required for each slot. This drastically simplifies your inventory management in classrooms and Fablabs.
 
 ## 📺 Core Components & Displays Cost Breakdown
