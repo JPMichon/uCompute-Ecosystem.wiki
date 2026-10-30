@@ -20,9 +20,9 @@ In a standard educational setup, students write code on a PC and rely constantly
 
 # 💾 Installing **uComputeOS**
 
-## 🖥️ Dual-Display Firmware Variants (ST7789 vs. SSD1306)
+**uComputeOS** is available in two variants (ST7789 IPS or SSD1306 monochrome) with specific hardware dependencies and features like a splash screen, file manager, and dynamic execution. oth versions maintain identical core logic (File Manager, block-based multi-medium file copying, and runtime exception catching), but differ in how they interface with the display drivers and allocate internal memory resources.
 
-Because the **uCompute** features overlapping hardware footprints, **uComputeOS** comes in two distinct software flavors. Both versions maintain identical core logic (File Manager, block-based multi-medium file copying, and runtime exception catching), but differ in how they interface with the display drivers and allocate internal memory resources:
+## 🖥️ Dual-Display Firmware Variants (ST7789 vs. SSD1306)
 
 ### 🌈 1. Full-Color IPS Version (`uComputeOS_ST7789.py`)
 This version is tailored for the high-resolution **1.3" IPS TFT display (240x240 pixels)** over the high-speed **SPI0** bus.
