@@ -16,9 +16,12 @@ A major engineering challenge with educational platforms is preventing accidenta
 
 Thanks to an interlocking dual-diode protection framework, **both USB lines can safely remain connected at the same time** without any risk of frying your computer's motherboard or the microcontroller:
 
+
+```text
 [Main USB-C Power (5V)]  ------> [ Schottky Diode D1 ] ----+
                                                            |---> [ Onboard 3.3V Regulator ]
 [Pi Pico USB Power (5V)] ------> [ Pico Diode (Schottky) ]-+
+```
 
 1. **Onboard Protection (D1):** Your PCB integrates a high-efficiency Schottky isolation diode (**D1 - MBR120LSFT**). This diode acts as a one-way electrical valve, allowing external power to enter but strictly blocking any current from backing up into the computer's USB port if alternative power is introduced.
 2. **Raspberry Pi Pico Native Protection:** The official Raspberry Pi Pico board houses its own internal silicon protection circuit (traditionally a Schottky diode or a smart P-channel MOSFET routing logic on the `VSYS` / `VBUS` lines). 
