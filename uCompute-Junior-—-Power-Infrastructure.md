@@ -11,7 +11,7 @@ The **NEOPIXEL** addressable LED header requires a stable **5V rail** to drive t
 * **The Pitfall:** If you only power the system by plugging a USB cable into the Raspberry Pi Pico's micro-USB/Type-C port, the NeoPixel connector **will not receive power**. To light up your addressable LED strips, you must feed power through the main board's USB-C port to benefit from both the high current path and the integrated safety fuse protection.
 
 
-<img width="365" height="508" alt="image" src="https://github.com/user-attachments/assets/34b36a0a-3eb5-4863-95ff-5b1f09dd7c4b" />
+<img width="183" height="254" alt="image" src="https://github.com/user-attachments/assets/34b36a0a-3eb5-4863-95ff-5b1f09dd7c4b" />
 
 ---
 
