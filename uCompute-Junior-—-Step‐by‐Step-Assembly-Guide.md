@@ -2,8 +2,8 @@
 
 This manual covers the step-by-step soldering sequence for the uCompute Junior (REV 1.0). Follow this precise chronological order (soldering from the lowest profile components to the tallest mechanical parts) to ensure a smooth and clean assembly process.
 
+<img width="454" height="296" alt="image" src="https://github.com/user-attachments/assets/3ca15f9b-8e67-4f27-b9e5-0778ecaa090e" />
 
-<img width="1115" height="734" alt="image" src="https://github.com/user-attachments/assets/680131aa-7a45-4302-ba1e-2f04e4b2e130" />
 
 ---
 
