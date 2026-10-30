@@ -7,9 +7,9 @@ By welcoming a standard pre-assembled Raspberry Pi Pico board, it serves as the 
 💵 **Budget-Friendly:** With an estimated cost around **$20 CAD** per board (including PCB, Pi Pico, and screen), it is the perfect low-cost solution to equip an entire classroom or Fablab.
 
 *   **Option A: The Premium Color Framework (uComputeOS Native)**<br>
-    $7.60 (Components) + $2.00 (PCB) + $5.25 (Pico) = ~$14.85 CAD total per kit. <br>
+    $7.60 (Components + ST7789) + $2.00 (PCB) + $5.25 (Pico) = ~$14.85 CAD total per kit. <br>
 *   **Option B: The Ultra-Budget Monochrome Terminal**<br>
-    $5.65 (Components) + $2.00 (PCB) + $5.25 (Pico) = ~$12.90 CAD total per kit. <br>
+    $5.65 (Components + SSD1306) + $2.00 (PCB) + $5.25 (Pico) = ~$12.90 CAD total per kit. <br>
 
 ---
 
