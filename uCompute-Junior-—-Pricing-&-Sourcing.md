@@ -83,7 +83,7 @@ To fully complete your budget projection, the table below outlines the costs for
 
 ---
 
-### 🧮 Final Estimated Kit Formulas (Target: ~$25 CAD)
+### 🧮 Final Estimated Kit Formulas (Target: ~$20 CAD)
 
 Merging these figures and including a raw manufactured PCB matrix (~$2.00 CAD), the total cost of Ownership is.
 
