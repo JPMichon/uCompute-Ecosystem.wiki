@@ -13,6 +13,8 @@ The circuit operates via a precise configuration of four resistors and a hardwar
 *   **R9, R8, R7 (1kΩ each):** Arranged sequentially in series down the line toward the button mechanical pads.
 *   **C1 (10nF):** Wired in parallel with the Analog input line (`GPIO26`) to serve as a low-pass hardware filter. This capacitor suppresses mechanical switch contact bounce (debouncing) and layout thermal noise spikes, ensuring clean analog sampling readouts.
 
+<img width="267" height="191" alt="image" src="https://github.com/user-attachments/assets/04f0f423-50d6-431f-afdc-11016c9014bd" />
+
 ---
 
 ## 🧮 Mathematical Voltage Dividers & ADC Windows
