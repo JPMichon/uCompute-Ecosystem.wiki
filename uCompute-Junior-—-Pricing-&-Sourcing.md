@@ -11,6 +11,9 @@ By welcoming a standard pre-assembled Raspberry Pi Pico board, it serves as the 
 *   **Option B: The Ultra-Budget Monochrome Terminal**<br>
     $5.65 (Components + SSD1306) + $2.00 (PCB) + $5.25 (Pico) = ~$12.90 CAD total per kit. <br>
 
+> [!NOTE]
+> If you are a beginner and have never ordered printed circuit boards before, you should know that there are many online platforms available. Personally, I use JLCPCB's services. If you want to test their website, you can use my referral link: **[JLCPCB](https://jlcpcb.com/?from=REDLD)**. This will allow you to get discount coupons for your first prints, while offering me credits to support and finance my future projects. Of course, you are under no obligation to do so, but it is an excellent way to give the channel a helping hand!
+
 ---
 
 ## 📺 Dual Display Versatility (Color TFT vs. Economy OLED)
