@@ -65,7 +65,7 @@ To fully complete your budget projection, the table below outlines the costs for
 | Component / Part | Qty | Description & Use Case | Unit Cost (1 Unit / Retail) | Unit Cost (50+ Volume Bulk) | Primary Sourcing Channel |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **Raspberry Pi Pico (Vanilla)** | 1 | Pre-assembled dual-core RP2040 board (no Wi-Fi), headers unpopulated. | $6.50 - $8.00 | **$5.00 - $5.50** | Official Pi Distributors (BuyPi / DigiKey) |
-| **ST7789 SPI Color TFT** | 1 | 1.3" IPS Panel (240x240 pixels). Native option for full uComputeOS graphical experience. | $7.50 - $10.00 | **$3.50 - $4.50** | AliExpress (Choice Bundle) / LCSC |
+| **ST7789 SPI Color TFT** | 1 | 1.3" IPS Panel (240x240 pixels). Native option for full uComputeOS graphical experience. | $7.50 - $10.00 | **$3.50 - $4.50** | AliExpress (Choice Bundle) / Any Bulk Retailer |
 | **SSD1306 I2C OLED** | 1 | 0.96" Monochrome Panel (128x64 pixels). Low-cost, low-power option for entry-level code. | $4.50 - $6.00 | **$1.80 - $2.30** | AliExpress / Any Bulk Retailer |
 
 ---
