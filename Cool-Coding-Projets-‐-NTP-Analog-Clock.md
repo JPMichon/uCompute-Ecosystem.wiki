@@ -209,7 +209,7 @@ If you are using an **ESP-01S** module instead of the integrated ESP-12F board, 
 | **H1-2** & **H1-4** | `GND` | **Pin 1** | `GND` | Common ground reference |
 | **H1-3** | `3V3` | **Pin 5** | `VCC` | Power supply (3.3V) |
 | **GPIO16** | `ESP_RST` | **Pin 6** | `RST` | Hardware reset line |
-| **GPIO16** | `ESP_EN` | **Pin 7** | `CH_PD` | Chip enable (Must be HIGH to boot) |
+| **GPIO17** | `ESP_EN` | **Pin 7** | `CH_PD` | Chip enable (Must be HIGH to boot) |
 | **GPIO01** | `RX1` (Pico RX) | **Pin 8** | `TXD` | Transmit data cross-connection |
 | **GPIO00** | `TX1` (Pico TX) | **Pin 4** | `RXD` | Receive data cross-connection |
 
