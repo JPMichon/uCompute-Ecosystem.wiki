@@ -12,7 +12,7 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 *   [uCompute Junior — Pricing & Sourcing](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Pricing-&-Sourcing) — Complete Bill of Materials (BOM), interactive ordering advice, and cost optimization for schools.
 
 ### 💻 uCompute & uCompute2 or uCompute Junior (Core System Hardware & Subtleties)
-*   [uCompute — User Buttons Particularities](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-User-Buttons-Particularities) — Hardware circuit analysis of the analog resistor ladder, hardware debouncing filters, and 16-bit ADC window tables.
+*   [uCompute — User Buttons Particularities](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-User-Buttons-Particularities) — Hardware circuit of the analog resistor ladder, hardware debouncing filters, and 16-bit ADC window tables.
 *   [uCompute — ST7789 240x240 IPS Display pitfall](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-ST7789-240x240-IPS-Display-pitfall) — How to drive generic 7-pin IPS screens without a physical CS pin by forcing SPI Mode 3 (`polarity=1`).
 *   [uCompute2 — NeoPixel (WS2812B) Timing & Frequency Troubleshooting](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute2-%E2%80%94-NeoPixel-(WS2812B)-Timing-&-Frequency-Troubleshooting) — Understanding the 150 MHz ARM Cortex-M33 cache pipeline constraints and running clock-compensated diagnostic sweep scripts.
 
