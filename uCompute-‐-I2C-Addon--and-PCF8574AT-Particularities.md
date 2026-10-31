@@ -8,7 +8,6 @@ To enrich the user interface, the project integrates an optional second PCB that
 
 *   **Visual Interface:** Support for an SSD1306 OLED display connected via I2C.
 *   **User Inputs:** 3 push buttons (`BTN1`, `BTN2`, `BTN3`) managed through a PCF8574AT pin expander (saving critical GPIO pins on the RP2040).
-*   **Environmental Sensors:** Footprint/slot for an AHT20 + BMP280 combined temperature/humidity/pressure sensor.
 *   **Onboard Storage:** A dedicated AT24Cxxx EEPROM memory chip for the module.
 *   **WRITE Jumper:** Allows connecting the `WP` (Write Protect) pin to ground (`GND`) to enable write operations on the EEPROM. Left open, the EEPROM remains locked in read-only mode.
 *   **Daisy Chaining:** Integrates a fuse-protected `I2C-INPUT` port and two output ports (`I2C-OUT1`, `I2C-OUT2`) to easily chain additional modules.
