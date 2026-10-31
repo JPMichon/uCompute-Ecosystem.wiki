@@ -1,16 +1,18 @@
 # 🔌 Extension Module: RetroPico I2C Addon (v1.1)
 
-To enrich the user interface, the project integrates an optional second PCB that connects directly to the main I2C port: the **RetroPico I2C Addon**.
+The RetroPico I2C Addon is an optional second PCB connecting directly to the main I2C port to enrich the user interface.
 
 ---
 
-## 🧭 Module Features
+## 🧭 Module Features & I2C Addresses
+*   **Visual & Storage:** Supports an SSD1306 OLED display (`0x3C`) and an AT24Cxxx EEPROM (`0x51`).
+*   **Inputs & Daisy Chaining:** Uses a PCF8574AT expander (`0x20`) for 3 push buttons (`BTN1`, `BTN2`, `BTN3`), features a WRITE jumper for EEPROM protection, and includes fuse-protected I/O ports for daisy chaining.
 
-*   **Visual Interface:** Support for an SSD1306 OLED display connected via I2C.
-*   **User Inputs:** 3 push buttons (`BTN1`, `BTN2`, `BTN3`) managed through a PCF8574AT pin expander (saving critical GPIO pins on the RP2040).
-*   **Onboard Storage:** A dedicated AT24Cxxx EEPROM memory chip for the module.
-*   **WRITE Jumper:** Allows connecting the `WP` (Write Protect) pin to ground (`GND`) to enable write operations on the EEPROM. Left open, the EEPROM remains locked in read-only mode.
-*   **Daisy Chaining:** Integrates a fuse-protected `I2C-INPUT` port and two output ports (`I2C-OUT1`, `I2C-OUT2`) to easily chain additional modules.
+## 🛠 Prototyping Header (H1)
+An 8-pin header broken out from the PCF8574AT allows hardware expansion: Pins 1-4 handle address/GND, Pins 5-7 provide free I/Os (`P0`-`P2`), and Pin 8 (`P3`) drives the status LED.
+
+## ⚙️ Python Functions & Code
+The module utilizes specific Python functions for polling and control. You can find the full code blocks, including `WaitAddonBTN()`, `Read_Keys()`, and `flash_led_P7()`, in the provided reference.
 
 ---
 
