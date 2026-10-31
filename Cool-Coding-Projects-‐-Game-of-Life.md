@@ -2,7 +2,8 @@
 
 This project implements a high-performance cellular automaton simulation of the famous **Conway's Game of Life** optimized for the `uCompute V1.x` architecture. It features full-screen matrix computation, hardware double-buffering using an isolated RAM block, and customized color styling for cells and structural borders.
 ## 📸 Showcase
-!<img width="775" height="385" alt="image" src="https://github.com/user-attachments/assets/4cd572aa-3570-4a70-9ef4-29afc6fe46c5" /><br>
+<video src="https://github.com/JPMichon/uCompute-Ecosystem/raw/main/Videos/GameofLife.webm" autoplay loop muted playsinline width="100%"></video>
+
 *Figure: John Conway's Game of Life rendering an active cellular generation with custom contrast borders on the uCompute2 platform.*
 
 
