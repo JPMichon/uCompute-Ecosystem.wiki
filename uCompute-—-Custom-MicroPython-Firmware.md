@@ -57,7 +57,7 @@ set(MICROPY_HW_BOARD_NAME "uCompute RP2040 Custom")
 set(MICROPY_HW_MCU "RP2040")
 
 # Adjust flash sizing boundaries (e.g., 4MB configuration setup)
-set(MICROPY_HW_FLASH_STORAGE_BYTES (2 * 1024 * 1024)) 
+set(MICROPY_HW_FLASH_STORAGE_BYTES (4 * 1024 * 1024)) 
 ```
 
 #### `mpconfigboard.h`
@@ -67,7 +67,7 @@ Overrides internal C macro properties used by the kernel layer:
 #define MICROPY_HW_MCU                 "RP2040"
 
 // Explicitly declare target QFlash hardware metrics
-#define MICROPY_HW_FLASH_STORAGE_BYTES (2 * 1024 * 1024)
+#define MICROPY_HW_FLASH_STORAGE_BYTES (4 * 1024 * 1024)
 ```
 
 #### `pins.csv`
