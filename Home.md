@@ -1,7 +1,8 @@
-## 📖 What You Will Find in This Wiki
 
 > 💡 **Important Note for Makers & Educators:** 
 > The **uCompute Ecosystem** is a user-friendly wrapper built on standard **MicroPython**, meaning all documentation, tips, and tricks apply directly to any standard Raspberry Pi Pico board.
+
+## 📖 What You Will Find in This Wiki
 
 This hub compiles comprehensive hardware and software guidelines, structured into specialized sections to match your current platform:
 
