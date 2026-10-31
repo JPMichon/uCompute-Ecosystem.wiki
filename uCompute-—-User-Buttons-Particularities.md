@@ -23,29 +23,8 @@ When any push-button is closed, it anchors its respective node along the resisto
 
 MicroPython translates this analog voltage into a standard **16-bit raw integer** ranging from `0` to `65535` via the `read_u16()` method.
 
-### 1. Idle State (No Key Pressed)
-With all switches open, no current flows down the chain. The ADC channel is saturated by the 10kΩ pull-up wire.
-*   **Formula:** \(V_{\text{out}} = 3.3\text{V}\)
-*   **Theoretical ADC Value:** \(65535\)
-*   **Code Guard Seuil:** `> 64000` (Leaves a safe ceiling buffer for rail fluctuation noise).
+<img width="524" height="290" alt="image" src="https://github.com/user-attachments/assets/0392fda5-8da8-4636-a05d-28846c33698c" />
 
-### 2. BTN3 Pressed
-Pressing `BTN3` grounds the node between `R9` and `R8`. The current only flows through `R10` (10k) and `R9` (1k).
-*   **Formula:** \(V_{\text{out}} = 3.3\text{V} \times \frac{1\text{k}\Omega}{10\text{k}\Omega + 1\text{k}\Omega} = 3.3\text{V} \times \frac{1}{11} \approx 0.30\text{V}\)
-*   **Theoretical ADC Value:** \(65535 \times \frac{1}{11} \approx \mathbf{5957}\)
-*   **Code Window Target:** `< 7000`
-
-### 3. BTN2 Pressed
-Pressing `BTN2` grounds the node between `R8` and `R7`. The active bottom resistance becomes \(R_9 + R_8 = 2\text{k}\Omega\).
-*   **Formula:** \(V_{\text{out}} = 3.3\text{V} \times \frac{2\text{k}\Omega}{10\text{k}\Omega + 2\text{k}\Omega} = 3.3\text{V} \times \frac{2}{12} \approx 0.55\text{V}\)
-*   **Theoretical ADC Value:** \(65535 \times \frac{1}{6} \approx \mathbf{10922}\)
-*   **Code Window Target:** `7000` to `< 12000`
-
-### 4. BTN1 Pressed
-Pressing `BTN1` grounds the bottom edge of `R7`. The entire series stack is active: \(R_9 + R_8 + R_7 = 3\text{k}\Omega\).
-*   **Formula:** \(V_{\text{out}} = 3.3\text{V} \times \frac{3\text{k}\Omega}{10\text{k}\Omega + 3\text{k}\Omega} = 3.3\text{V} \times \frac{3}{13} \approx 0.76\text{V}\)
-*   **Theoretical ADC Value:** \(65535 \times \frac{3}{13} \approx \mathbf{15123}\)
-*   **Code Window Target:** `12000` to `< 16000`
 
 ---
 
