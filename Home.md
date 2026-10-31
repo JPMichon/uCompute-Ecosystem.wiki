@@ -10,6 +10,8 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 *   [uCompute Junior — Assembly Guide](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Assembly-Guide) — Step-by-step hand-soldering instructions, 0805 component tracking, and safety verification tips.
 *   [uCompute Junior — Power Source](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Power-Source) — Deep dive into the electrical isolation rails, USB power input handling, and voltage regulators.
 *   [uCompute Junior — Pricing & Sourcing](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Pricing-&-Sourcing) — Complete Bill of Materials (BOM), interactive ordering advice, and cost optimization for schools.
+*   [uCompute Junior — Architecture & Compatibility Notes](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Compatibility-Notes) — Understanding the 99% shared DNA framework, missing GPIO workarounds, and robust coding rules for educators.
+
 
 ### 💻 uCompute & uCompute2 or uCompute Junior (Core System Hardware & Subtleties)
 *   [uCompute — User Buttons Particularities](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-User-Buttons-Particularities) — Hardware circuit of the analog resistor ladder, hardware debouncing filters, and 16-bit ADC window tables.
