@@ -134,7 +134,7 @@ try:
                 if package:
                     try:
                         msg = package.decode('utf-8', errors='ignore').replace('\x00', '')
-                        clean_msg = msg.strip(" \n\(\r\\)t")
+                        clean_msg = msg.strip(" \n\r\t")
                         if len(clean_msg) > 0:
                             print("Message Received:", clean_msg)
                     except Exception as decoding_error:
