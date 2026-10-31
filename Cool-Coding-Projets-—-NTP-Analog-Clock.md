@@ -1,5 +1,8 @@
 # 🕒 NTP Analog Clock
 
+<img width="980" height="507" alt="image" src="https://github.com/user-attachments/assets/e457472d-5175-4395-acdf-b5f5b18da566" /><br>
+*Figure: The uCompute system running the NTP Analog Clock, displaying real-time internet-synchronized time on the ST7789 display.*
+
 This project demonstrates how to turn your uCompute into a retro-style luxury analog watch synchronized over the internet. It uses the onboard ESP8266/ESP32 AT-command firmware layer to fetch network time (NTP), decodes the timestamp, and renders a smooth clock face on the ST7789 display.
 
 **This can be achieved in two ways:** <br>
@@ -15,15 +18,23 @@ or<br>
 *   **`framebuf2` library** (enhanced MicroPython frame buffer) to support advanced drawing features and fonts.
 *   A `SECRET.py` file uploaded to your root folder containing your WiFi credentials.
 
-## 🔑 Prerequisites: `SECRET.py`
+## 🔑 Prerequisites: Credentials Isolation (`SECRET.py`)
 
-Before running the main script, make sure you have a `SECRET.py` file on your MicroPython filesystem with the following structure:
+As a software engineering best practice, sensitive information such as WiFi credentials (`_SSID`, `_WifiPWD`) should **never be hardcoded** into your main application scripts (`main.py`). Separating configuration secrets from executable source code provides several key architectural advantages:
+
+1. **Version Control Security:** It prevents accidental leaks of private configurations, security keys, or personal Wi-Fi passwords when pushing revisions to open-source public repositories like GitHub.
+2. **Environment Portability:** It allows deployment on different test benches or network environments simply by swapping or modifying a single configuration payload without altering the core codebase.
+
+Before running the main synchronization engine, create a standalone `SECRET.py` file on your MicroPython local filesystem root directory matching the following structure:
 
 ```python
-# SECRET.py
-_SSID = "Your_WiFi_Name"
-_WifiPWD = "Your_WiFi_Password"
+# SECRET.py - Keep this file local and secure!
+_SSID = "Your_WiFi_Network_Name"
+_WifiPWD = "Your_Secret_WiFi_Password"
 ```
+
+⚠️ **Important Note for Developers:** Always add `SECRET.py` to your local project's **`.gitignore`** file before executing any automated tracking or push scripts to ensure your personal credentials remain safely contained within your physical board.
+
 
 ## 💻 Source Code (`main.py`)
 
