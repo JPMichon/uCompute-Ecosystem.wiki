@@ -1,6 +1,6 @@
-# 🔌 Extension Module: RetroPico I2C Addon (v1.1)
+# 🔌 Extension Module: I2C Addon (v1.1)
 
-The RetroPico I2C Addon is an optional second PCB connecting directly to the main I2C port to enrich the user interface.
+The I2C Addon is an optional second PCB connecting directly to the main I2C port to enrich the user interface.
 
 ---
 
