@@ -5,7 +5,7 @@ The **uCompute Junior** is designed as a "Bring Your Own Pico" educational platf
 However, because a standard Raspberry Pi Pico board does not expose **GPIO 23** and **GPIO 24** on its physical pinout headers, the uCompute Junior hardware layout implements two brilliant architectural trade-offs to free up those lines while maintaining strict software continuity.
 
 <img width="971" height="683" alt="image" src="https://github.com/user-attachments/assets/4e2a0376-6448-4cb6-9020-a84c35da054f" /><br>
-Black Arrows pointing the diffence with uCompute 1 & 2
+**Black arrows** pointing to the differences with **uCompute 1 & 2**
 
 
 ---
