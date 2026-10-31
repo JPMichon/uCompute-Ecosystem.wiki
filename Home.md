@@ -6,7 +6,7 @@
 
 This hub compiles comprehensive hardware and software guidelines, structured into specialized sections to match your current platform:
 
-### 🎓 uCompute Junior (Educational Platform)
+### 🎓 uCompute Junior (Bring your own PICO)
 *   [uCompute Junior — Assembly Guide](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Assembly-Guide) — Step-by-step hand-soldering instructions, 0805 component tracking, and safety verification tips.
 *   [uCompute Junior — Power Source](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Power-Source) — Deep dive into the electrical isolation rails, USB power input handling, and voltage regulators.
 *   [uCompute Junior — Pricing & Sourcing](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-Junior-%E2%80%94-Pricing-&-Sourcing) — Complete Bill of Materials (BOM), interactive ordering advice, and cost optimization for schools.
