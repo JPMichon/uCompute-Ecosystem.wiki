@@ -4,6 +4,16 @@ Establishing a reliable wireless connection between a **Raspberry Pi Pico (Micro
 
 ---
 
+## ⚡ Crucial Hardware Requirement: Power Stability
+
+The nRF24L01+ module is **extremely sensitive to voltage ripples and power supply fluctuations**. During transmission bursts, it draws sudden spikes of current that regular microcontrôleur 3.3V rails often fail to stabilize, leading to silent packet loss or hardware freezes.
+
+*   **The Golden Rule:** Always solder or connect a **10µF to 100µF decoupling capacitor** (electrolytic or tantalum) directly across the `VCC` and `GND` pins of the nRF24L01+ module.
+*   Keep the capacitor leads as short as possible to effectively absorb high-frequency electrical noise.
+*   Ensure you are powering the module from a dedicated, clean 3.3V source (do not mix it with noisy high-current motor lines).
+
+---
+
 ## 🧠 Core Alignment Principles
 
 1. **Static Payloads:** Disable dynamic payloads and enforce a rigid, identical size (e.g., `20 bytes`).
