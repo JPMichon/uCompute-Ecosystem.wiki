@@ -19,9 +19,7 @@ To enrich the user interface, the project integrates an optional second PCB that
 
 | Device | Address |
 | :--- | :---: |
-| **AHT20** | `0x38` |
 | **SSD1306** | `0x3C` |
-| **BMP280** | `0x77` |
 | **AT24Cxxx** | `0x51` |
 | **PCF8574AT** | `0x20` |
 
