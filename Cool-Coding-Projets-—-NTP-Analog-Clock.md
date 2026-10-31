@@ -1,9 +1,11 @@
 # 🕒 NTP Analog Clock
 
-<img width="980" height="507" alt="image" src="https://github.com/user-attachments/assets/e457472d-5175-4395-acdf-b5f5b18da566" /><br>
+This project demonstrates how to turn your uCompute into a retro-style luxury analog watch synchronized over the internet. It uses the onboard ESP8266/ESP32 AT-command firmware layer to fetch network time (NTP), decodes the timestamp, and renders a smooth clock face on the ST7789 display.
+
+## 📸 Showcase
+!<img width="980" height="507" alt="image" src="https://github.com/user-attachments/assets/e457472d-5175-4395-acdf-b5f5b18da566" /><br>
 *Figure: The uCompute system running the NTP Analog Clock, displaying real-time internet-synchronized time on the ST7789 display.*
 
-This project demonstrates how to turn your uCompute into a retro-style luxury analog watch synchronized over the internet. It uses the onboard ESP8266/ESP32 AT-command firmware layer to fetch network time (NTP), decodes the timestamp, and renders a smooth clock face on the ST7789 display.
 
 **This can be achieved in two ways:** <br>
     *   Using the native **ESP-12F Communication Modules** directly connected to the communication socket<br>
