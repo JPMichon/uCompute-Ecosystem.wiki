@@ -67,6 +67,31 @@ def WaitAddonBTN():
 ```
 
 ---
+### 1. Button Status Reader
+
+The following Python function checks the status of pins P4, P5, and P6 and returns the active key string (Active-low configuration - GND):
+
+```python
+def Read_Keys():
+    pcf = PCF8574(i2c, address=_PCF8574AT)
+    # Étape essentielle pour le PCF8574 : écrire des '1' sur les broches en entrée
+    # pour activer leur fonctionnement en lecture / pull-up interne.
+    # Masque pour isoler les broches P4, P5, P6 (0x70)
+    pcf.port = 0x70 
+    
+    _KeyPress = 'null'
+    
+    # Lecture des états des broches (0 = Pressé, 1 = Relâché)
+    if not pcf.pin(4):   # Si P4 est à 0 (GND)
+        _KeyPress = 'down'
+    elif not pcf.pin(5): # Si P5 est à 0 (GND)
+        _KeyPress = 'select'
+    elif not pcf.pin(6): # Si P6 est à 0 (GND)
+        _KeyPress = 'up'
+        
+    return _KeyPress
+```
+---
 
 ## 💡 Output Control: LED Blinking
 
