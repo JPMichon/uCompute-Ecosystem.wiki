@@ -193,6 +193,30 @@ if __name__ == "__main__":
     main()
 ```
 
+
+## 🔌 Connection Guide: ESP-01S to uCompute (H1 Header)
+
+If you are using an **ESP-01S** module instead of the integrated ESP-12F board, follow this pinout mapping to wire it correctly using the uCompute **H1 expansion header**:
+
+<img width="592" height="553" alt="image" src="https://github.com/user-attachments/assets/e1cd32ad-22ae-47cd-b99e-58ef0d3ea19d" />
+
+
+
+### 📊 Pin Mapping Table
+
+| H1 Pin (uCompute) | uCompute Function | ESP-01S Pin | ESP-01S Function | Note |
+| :--- | :--- | :--- | :--- | :--- |
+| **H1-2** & **H1-4** | `GND` | **Pin 1** | `GND` | Common ground reference |
+| **H1-3** | `3V3` | **Pin 5** | `VCC` | Power supply (3.3V) |
+| **GPIO16** | `ESP_RST` | **Pin 6** | `RST` | Hardware reset line |
+| **GPIO16** | `ESP_EN` | **Pin 7** | `CH_PD` | Chip enable (Must be HIGH to boot) |
+| **GPIO01** | `RX1` (Pico RX) | **Pin 8** | `TXD` | Transmit data cross-connection |
+| **GPIO00** | `TX1` (Pico TX) | **Pin 4** | `RXD` | Receive data cross-connection |
+
+*Note: Pins **2 (IO2)** and **3 (IO0)** on the ESP-01S can be left disconnected for standard AT-command operations.*
+
+
+
 ## 🧠 Architectural Insights
 
 ### 1. The NTP Epoch Conversion Subtlety
