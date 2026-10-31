@@ -1,4 +1,4 @@
-# 🎓 uCompute Junior — Architecture & Compatibility Notes
+# 🎓 uCompute Junior — Compatibility Notes
 
 The **uCompute Junior** is designed as a "Bring Your Own Pico" educational platform. It shares **99% of the core software and hardware DNA** with the main uCompute ecosystem, allowing students and makers to run the exact same scripts across different boards. 
 
