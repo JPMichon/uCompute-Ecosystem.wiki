@@ -23,6 +23,15 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 
 ---
 
+### 🚀 Cool Coding Projects (Community & Showcase)
+
+Put your MicroPython skills to the test! This section features interactive projects, retro-games, and practical scripts optimized for the uCompute hardware specifications and modules.
+
+*   🕒 **[uCompute — NTP Analog Clock](uCompute-—-NTP-Analog-Clock)** — Turn your board into a luxury analog clock synced via internet NTP servers using raw AT communication layers (compatible with ESP-12F or ESP-01S modules).
+*   🕹️ **[uCompute — Retro Arcade Breakout](uCompute-—-Retro-Arcade-Breakout)** — A complete brick-breaker game leveraging hardware-accelerated double buffering, custom ADC resistor ladder input tracking, and piezoelectric sound effects.
+
+---
+
 ## 📜 Philosophy & License
 
 This entire ecosystem is a non-commercial, hobbyist initiative born out of a personal challenge to blend classic embedded hardware principles with modern, powerful microcontrollers. Everything is open-source and shared under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license. Commercial distribution of bare PCBs, pre-assembled kits, or commercial derivatives is strictly prohibited without prior authorization.
