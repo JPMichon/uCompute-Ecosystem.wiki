@@ -23,8 +23,13 @@ When any push-button is closed, it anchors its respective node along the resisto
 
 MicroPython translates this analog voltage into a standard **16-bit raw integer** ranging from `0` to `65535` via the `read_u16()` method.
 
-<img width="524" height="290" alt="image" src="https://github.com/user-attachments/assets/0392fda5-8da8-4636-a05d-28846c33698c" />
 
+| Bouton pressé | Formule théorique | Tension théorique | Valeur ADC 16-bit attendue | Fenêtre de détection suggérée |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aucun (Idle)** | $V_{out} = 3.3\text{V}$ | $3.30\text{V}$ | $65535$ | $> 60000$ |
+| **BTN3** | $V_{out} = 3.3\text{V} \times \frac{0\text{k}}{10\text{k} + 0\text{k}}$ | $0.00\text{V}$ | $0$ | $0 - 2000$ |
+| **BTN2** | $V_{out} = 3.3\text{V} \times \frac{1\text{k}}{10\text{k} + 1\text{k}}$ | $0.30\text{V}$ | $\approx 5957$ | $4000 - 8000$ |
+| **BTN1** | $V_{out} = 3.3\text{V} \times \frac{2\text{k}}{10\text{k} + 2\text{k}}$ | $0.55\text{V}$ | $\approx 10922$ | $9000 - 13000$ |
 
 ---
 
