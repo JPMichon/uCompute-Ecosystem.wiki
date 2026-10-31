@@ -1,6 +1,6 @@
-# 🔌 I2C Extension Module
+# 🔌 Extension Module: RetroPico I2C Addon (v1.1)
 
-To enrich the user interface, the project integrates an optional second PCB that connects directly to the main I2C port.
+To enrich the user interface, the project integrates an optional second PCB that connects directly to the main I2C port: the **RetroPico I2C Addon**.
 
 ---
 
@@ -21,6 +21,22 @@ To enrich the user interface, the project integrates an optional second PCB that
 | **SSD1306** | `0x3C` |
 | **AT24Cxxx** | `0x51` |
 | **PCF8574AT** | `0x20` |
+
+---
+
+## 🛠 Prototyping Header (H1)
+
+The board features a dedicated **8-pin prototyping header (H1)** broken out directly from the PCF8574AT pin expander. This allows for external hardware expansion and custom prototyping without altering the main board routing.
+
+### Pinout Mapping:
+*   **Pin 1-4:** Connected to the PCF8574AT address pins (`A0`, `A1`, `A2`) and `GND`.
+*   **Pin 5-7:** Routed straight to the unused/available I/O pins of the expander: **`P0`**, **`P1`**, and **`P2`**.
+*   **Pin 8:** Connected to **`P3`**, which also drives the status indicator LED through a 2kΩ current-limiting resistor (`R3`).
+
+### Prototyping Applications:
+*   **Hardware Reconfigurations:** You can use external jumpers on Pins 1-3 to dynamically tie `A0`, `A1`, or `A2` to ground to alter the I2C address if needed.
+*   **Custom I/O Extension:** Pins 5, 6, and 7 provide three completely free quasi-bidirectional digital I/Os (`P0`-`P2`) to connect external sensors, relays, or diagnostic tools.
+*   **Visual Debugging Output:** Pin 8 (`P3`) can be sampled to read or toggle the onboard indicator LED state externally.
 
 ---
 
