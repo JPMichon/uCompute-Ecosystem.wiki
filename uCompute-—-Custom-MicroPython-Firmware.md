@@ -92,6 +92,32 @@ The system resets automatically, granting your custom environment immediate acce
 
 ---
 
+## 🚀 MicroPython v1.24+ Architecture Shifts: The RP2350 Case (uCompute2)
+
+Compiling for the next-generation **RP2350 (uCompute2)** introduces a major structural change in the MicroPython repository layout. Starting with MicroPython v1.24+, the build system merges architecture profiles to accommodate both the ARM Cortex-M33 and the Hazard3 RISC-V cores.
+
+### 🗺️ The New Repository Path
+Instead of operating inside `ports/rp2`, the target source folder has been renamed to unify the platform:
+```bash
+cd ports/rp2_pico
+```
+You must place your custom board definition directory inside `ports/rp2_pico/boards/UCOMPUTE2/`.
+
+### 🎛️ Compilation Command Shift
+When compiling for the RP2350, you must explicitly pass the architecture sub-variant using CMake variables to target the correct compiler flags:
+```bash
+make BOARD=UCOMPUTE2 VARIANT=RP2350
+```
+
+---
+
+## ⚠️ The Vanilla Firmware Fallback (Backward Compatibility)
+
+A major strength of the uCompute hardware DNA is its **resilience and backward compatibility**:
+
+*   **It Will Boot:** If you flash an official, "vanilla" Raspberry Pi Pico or Pico 2 firmware binary onto a custom uCompute board, **the system will work perfectly fine**. The microcontroller will boot, the GPIOs will map correctly, and you can run your MicroPython scripts immediately.
+*   **The Sizing Penalty:** The only drawback is that the official binaire enforces a strict **2 MB memory cap**. Any extra flash capacity soldered onto your custom board (4 MB, 8 MB, or 16 MB) will remain invisible and unallocated until you flash a dedicated, custom-compiled firmware.
+
 ## 🎓 Advanced Value for Educational Labs & Advanced Makers
 This customization technique removes absolute dependencies on pre-assembled modules and provides an advanced pedagogical exercise for computer engineering students:
 *   Teaches how memory maps (`Flash Storage Layouts`) partition firmware binaries from file storage environments.
