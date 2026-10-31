@@ -44,23 +44,22 @@ CONFIG = {
     "center_y": 120,
     "radius": 110,
     "ntp_server": "pool.ntp.org",
-    "gmt_offset": -4 * 3600, # Adjust for your local timezone (e.g., -4h for EDT)
+    "gmt_offset": -4 * 3600,
     "colors": {
         "BG": st7789.BLACK,
         "DIAL": st7789.WHITE,
         "HOUR": st7789.WHITE,
-        "DateBox": 0x45b0, # STEELBLUE
-        "DateBox_border": 0xff1f, # LIGHTYELLOW
-        "MIN": 0x7BEF, # Light Gray
-        "SEC": 0xF800, # Red
-        "NTP": 0x7BEF, # Light Gray
-        "TXT": st7789.WHITE  
+        "DateBox": 0x45b0, #STEELBLUE
+        "DateBox_border": 0xff1f, #LIGHTYELLOW
+        "MIN": 0x7BEF, # Gris clair
+        "SEC": 0xF800, # Rouge
+        "NTP": 0x7BEF, # Gris clair
+        "TXT": st7789.WHITE  # 
     }
 }
 
 class UCompute:
     def __init__(self):
-        # Initialized with polarity=1 and phase=1 for the ST7789 CS-less compatibility
         self.spi = SPI(0, baudrate=40000000, polarity=1, phase=1, sck=Pin(2), mosi=Pin(3))
         self.display = st7789.ST7789(
             self.spi, 240, 240,
@@ -90,7 +89,7 @@ class ESPManager:
         time.sleep(2)
 
     def send_at(self, cmd, timeout=3000, expected="OK"):
-        self.uart.write(cmd + "\(\r\\)n")
+        self.uart.write(cmd + "\r\n")
         start = time.ticks_ms()
         resp = b""
         while (time.ticks_ms() - start) < timeout:
@@ -114,7 +113,6 @@ class ESPManager:
             if raw:
                 try:
                     idx = raw.find(b':') + 1
-                    # Extract the transmit timestamp (bytes 40-43) and convert from 1900 Epoch to 1970 Epoch
                     return struct.unpack(">I", raw[idx:][40:44])[0] - 2208988800
                 except: pass
         return None
@@ -127,7 +125,7 @@ def draw_analog_clock(hw, t):
 
     f.fill(c["BG"])
 
-    # 1. Draw Dial Graduations (12 hours markers)
+    # 1. Dessiner le cadran (graduations)
     for i in range(12):
         angle = math.radians(i * 30)
         x1 = int(cx + (r - 10) * math.sin(angle))
@@ -136,38 +134,41 @@ def draw_analog_clock(hw, t):
         y2 = int(cy - r * math.cos(angle))
         f.line(x1, y1, x2, y2, c["DIAL"])
 
-    # Extract Hours, Minutes, Seconds
+    # Extraire Heures, Minutes, Secondes
     hh, mm, ss = t[3], t[4], t[5]
     
-    # 2. Luxury Watch Date Indicator Window
-    f.fill_rect(cx+40, cy-9, 50, 16, c["DateBox"])
-    f.rect(cx+40, cy-9, 50, 16, c["DateBox_border"])
+    # Date sur le côté "Montre de luxe"
+    f.fill_rect(cx+40, cy-9, 50, 16, c["DateBox"]) #petite boite pour la date
+    f.rect(cx+40, cy-9, 50, 16, c["DateBox_border"]) #petite boite pour la date
     date_str = "{:02d}/{:02d}".format(t[2], t[1])
     f.large_text(date_str, cx+45, cy-5, 1, c["TXT"])
     
-    # 3. Hour Hand (Short & Thick)
+    # 2. Aiguille des Heures (Courte et épaisse)
     h_angle = math.radians((hh % 12) * 30 + mm * 0.5)
     hx = int(cx + (r * 0.5) * math.sin(h_angle))
     hy = int(cy - (r * 0.5) * math.cos(h_angle))
     f.line(cx, cy, hx, hy, c["HOUR"])
-    f.line(cx+1, cy, hx+1, hy, c["HOUR"]) # Simulated width
+    f.line(cx+1, cy, hx+1, hy, c["HOUR"]) # Épaisseur simulée
 
-    # 4. Minute Hand (Long)
+    # 3. Aiguille des Minutes (Longue)
     m_angle = math.radians(mm * 6)
     mx = int(cx + (r * 0.8) * math.sin(m_angle))
     my = int(cy - (r * 0.8) * math.cos(m_angle))
     f.line(cx, cy, mx, my, c["MIN"])
 
-    # 5. Second Hand (Thin & Red)
+    # 4. Aiguille des Secondes (Fine et Rouge)
     s_angle = math.radians(ss * 6)
     sx = int(cx + (r * 0.9) * math.sin(s_angle))
     sy = int(cy - (r * 0.9) * math.cos(s_angle))
     f.line(cx, cy, sx, sy, c["SEC"])
 
-    # 6. Central Hub & NTP Metadata
+    # 5. Moyeu central
     f.fill_rect(cx-2, cy-2, 4, 4, c["DIAL"])
-    f.large_text(CONFIG["ntp_server"], cx-45, cy+40, 1, c["NTP"])
     
+  
+    
+    # affichage du serveru NTP
+    f.large_text(CONFIG["ntp_server"], cx-45, cy+40, 1, c["NTP"])
     hw.refresh()
 
 def main():
@@ -182,7 +183,6 @@ def main():
     if esp.connect_wifi(_SSID, _WifiPWD):
         ntp_sec = esp.get_ntp_time(CONFIG["ntp_server"])
         if ntp_sec:
-            # Compute time-sync delta with local hardware ticks
             offset = (ntp_sec + CONFIG["gmt_offset"]) - time.time()
             while True:
                 t = time.localtime(time.time() + int(offset))
