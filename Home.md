@@ -14,12 +14,14 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 
 
 ### 💻 uCompute & uCompute2 or uCompute Junior (Core System Hardware & Subtleties)
+* [The uCompute Board Family: Comparison & Hardware Nuances](https://github.com/JPMichon/uCompute-Ecosystem/wiki/The-uCompute-Board-Family:-Comparison-&-Hardware-Nuances) — The uCompute Ecosystem shares a common hardware DNA optimized for modularity
 *   [uCompute — User Buttons Particularities](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-User-Buttons-Particularities) — Hardware circuit of the analog resistor ladder, hardware debouncing filters, and 16-bit ADC window tables.
 *   [uCompute — ST7789 240x240 IPS Display pitfall](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-ST7789-240x240-IPS-Display-pitfall) — How to drive generic 7-pin IPS screens without a physical CS pin.
 *   [uCompute2 — NeoPixel (WS2812B) Timing & Frequency Troubleshooting](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute2-%E2%80%94-NeoPixel-(WS2812B)-Timing-&-Frequency-Troubleshooting) — Understanding the 150 MHz ARM Cortex-M33 cache pipeline constraints and running clock-compensated diagnostic sweep scripts.
 * [uCompute — ST7789 IPS Pitfall](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-ST7789-IPS-Pitfall) — Deep dive into the library and hardware register RGB/BGR patches.
 
 ### 🔌 Software Architecture & Communication Stacks
+*   [Editing uCompute — AI Coding Assistants](https://github.com/JPMichon/uCompute-Ecosystem/wiki/Editing-uCompute-%E2%80%94-AI-Coding-Assistants) — AI coding assistant (such as ChatGPT, Claude, or GitHub Copilot) to help you develop software for the uCompute Ecosystem
 *   [uCompute — uComputeOS](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-uComputeOS) — Structural breakdown of the main graphical user interface runtime environment and runtime fault-tolerance layers.
 *   [uCompute — Emulating a TTY Terminal](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-Emulating-a-TTY-Terminal) — Algorithmic explanation of the rolling log buffer (FIFO) and an object-oriented MicroPython class for scrolling SSD1306 displays.
 *   [uCompute — Cross-Platform nRF24L01 Communication](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-Cross%E2%80%90Platform-nRF24L01-Communication) — Resolving the library discrepancies between MicroPython (Pico) and `pyrf24` (Raspberry Pi).
