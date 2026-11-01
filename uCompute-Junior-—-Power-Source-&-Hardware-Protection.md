@@ -8,6 +8,9 @@ The power delivery and hardware protection of the **uCompute Junior (REV 1.1)** 
 * **The Rule:** The 5V line on the **NEOPIXEL** header connects directly to the main **Type-C USB port**, protected by the onboard **800mA resettable PPTC fuse (FUSE)**.
 * **The Pitfall:** Powering the system exclusively via the Raspberry Pi Pico's native USB port means the NeoPixel connector **receives no power**. (Main board USB-C power or 5V from H1) are required for addressable LED strips.
 
+> [!NOTE]
+> **Best Practice:** It is highly recommended to use a standard **USB power bank** to power the main USB-C port rather than a computer port. Since this Type-C connector is strictly wired for power (no data lines connected), using a battery pack provides total electrical isolation and fully protects your computer's motherboard from accidental external shorts during experimentation.
+
 ---
 
 ## 🛡️ 2. Dual-USB Safe Coexistence (Backfeeding Protection)
@@ -29,6 +32,8 @@ The power delivery and hardware protection of the **uCompute Junior (REV 1.1)** 
   * Schottky diode **D1** prevents backfeeding into the USB-C port.
 * **Peripheral Activation:** Powers the **NEOPIXEL** rail and feeds the Pico for 3.3V generation.
 
+> [!WARNING]
+> **DO NOT connect USB-C while powering via H1 5V pin.** Dual 5V sources cause voltage instability or hardware risks.
 ---
 
 ## 📟 5. Hardened I/O Port & GPIO Protection
