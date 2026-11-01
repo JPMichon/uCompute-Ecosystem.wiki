@@ -6,6 +6,11 @@ The **uCompute Ecosystem** shares a common hardware DNA optimized for modularity
 
 ## 🎓 1. uCompute Junior (v1.1)
 The "Bring Your Own Pico" variant. It drastically lowers the barrier to entry for hand-soldering in schools and Fablabs by eliminating bare-microchip soldering, relying instead on a pre-assembled Raspberry Pi Pico (1/2/W/2W) module mounted on female headers.
+
+Despite being a lighter variant, the Junior introduces **two major design advantages** over the rest of the family for lab testing and prototyping:
+* **Top-Mounted Prototyping Port:** The main expansion header (H1) is located **on top of the PCB**, unlike the rear-facing sockets of the standard uCompute boards. This allows the Junior to **sit completely flat on a desk or workbench**, making it the absolute perfect layout for breadboarding, classroom experimentation, and quick wiring.
+* **Dedicated UART Console Header:** It features a dedicated, standalone UART connector pin-header. This eliminates the need for messy, improvised Dupont cable splitting on the main H1 header just to capture serial console logs during debugging.
+
 * **The GPIO Hardware Constraint:** Because a standard Raspberry Pi Pico module does not break out the internal **GP23** and **GP24** pins of the RP2040/RP2350 chip, the Junior applies an architectural workaround:
   * **GP23** (originally NeoPixel control) is remapped to **GP06**.
   * **GP24** (originally broken out on Header H1) is remapped to **GP07**.
