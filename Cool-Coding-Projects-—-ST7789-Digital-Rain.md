@@ -8,7 +8,7 @@ By leveraging the advanced performance of `framebuf2`, this script bypasses stan
 
 Standard generic ST7789 displays often suffer from an inverted RGB/BGR color matrix due to manufacturing layout discrepancies. 
 
-To prevent messy software color conversion tables that slow down framebuf rendering, ot can be patched permanently patches in the library. By intercepting the `MADCTL (36h)` register inside the rotation matrix, the driver forces the **D3 bit to `1` (BGR encoding)**:
+To prevent messy software color conversion tables that slow down framebuf rendering, ot can be permanently patches in the library. By intercepting the `MADCTL (36h)` register inside the rotation matrix, the driver forces the **D3 bit to `1` (BGR encoding)**:
 
 ```python
 # Hardware patched rotation matrix inside uCompute's st7789.py
