@@ -41,3 +41,12 @@ Put your MicroPython skills to the test! This section features interactive proje
 
 This entire ecosystem is a non-commercial, hobbyist initiative born out of a personal challenge to blend classic embedded hardware principles with modern, powerful microcontrollers. Everything is open-source and shared under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license. Commercial distribution of bare PCBs, pre-assembled kits, or commercial derivatives is strictly prohibited without prior authorization.
 
+---
+
+## ✍️ A Note on Documentation
+
+As a native French speaker, I wanted to ensure this ecosystem's documentation is accessible to as many makers, teachers, and developers as possible globally. To achieve this, I collaborated with an AI assistant to help translate, refine, and structure these wiki pages into clean, professional English. 
+
+If you spot any linguistic quirks, typos, or areas that could be written more naturally, please feel free to contribute or open an issue! Your feedback is always welcome to help improve this project.
+
+
