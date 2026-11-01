@@ -1,6 +1,7 @@
 # 🦠 uCompute Simulation: John Conway's Game of Life
 
 This project implements a high-performance cellular automaton simulation of the famous **Conway's Game of Life** optimized for the `uCompute V1.x` architecture. It features full-screen matrix computation, hardware double-buffering using an isolated RAM block, and customized color styling for cells and structural borders.
+
 ## 📸 Showcase
 <img width="800" height="450" alt="gameoflife" src="https://github.com/user-attachments/assets/3d44223c-62a0-4b35-8c8e-db89b39ed598" />
 
