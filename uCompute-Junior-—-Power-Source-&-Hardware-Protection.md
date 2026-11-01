@@ -6,7 +6,7 @@ The power delivery and hardware protection of the **uCompute Junior (REV 1.1)** 
 
 ## 🟢 1. The NeoPixel Power Constraint (USB-C Mandate)
 * **The Rule:** The 5V line on the **NEOPIXEL** header connects directly to the main **Type-C USB port**, protected by the onboard **800mA resettable PPTC fuse (FUSE)**.
-* **The Pitfall:** Powering the system exclusively via the Raspberry Pi Pico's native USB port means the NeoPixel connector **receives no power**. Main board USB-C power is required for addressable LED strips.
+* **The Pitfall:** Powering the system exclusively via the Raspberry Pi Pico's native USB port means the NeoPixel connector **receives no power**. (Main board USB-C power or 5V from H1) are required for addressable LED strips.
 
 ---
 
