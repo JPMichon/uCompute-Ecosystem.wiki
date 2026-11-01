@@ -47,7 +47,7 @@ The next-generation evolution built entirely around the new ARM Cortex-M33 Raspb
 
 ## 🔌 Pinout & Function Assignments Reference
 
-The following lookup table establishes how specific peripherals map across the family tree. When writing cross-platform MicroPython scripts, pay close attention to the **Junior** reassignments:
+The following lookup table establishes how specific peripherals map across the family tree. When writing cross-platform MicroPython scripts, pay close attention to the **Junior** reassignments and missing physical control lines:
 
 | Peripheral / Subsystem | Function | uCompute Original | uCompute Junior | uCompute2 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,15 +57,73 @@ The following lookup table establishes how specific peripherals map across the f
 | **ST7789 IPS Display**| SDA (SPI MOSI) | GP03 | GP03 | GP03 |
 | **ST7789 IPS Display**| RES (Reset) | GP04 | GP04 | GP04 |
 | **ST7789 IPS Display**| DC (Data/Command) | GP05 | GP05 | GP05 |
+| **ST7789 IPS Display**| **BL / BLK (Backlight)** | **GP25** | **N/A (Tied High)** | **GP25** |
 | **NeoPixel Header** | Data Signal | **GP23** | **GP06** | **GP23** |
 | **Header H1 Prototyping**| Custom E/S Pin | **GP24** | **GP07** | **GP24** |
 | **Shared SPI Bus** | SCLK (Clock) | GP10 | GP10 | GP10 |
 | **Shared SPI Bus** | MOSI | GP11 | GP11 | GP11 |
 | **Shared SPI Bus** | MISO | GP12 | GP12 | GP12 |
 | **MicroSD Slot** | CS (Chip Select) | GP13 | GP13 | GP13 |
+| **MicroSD Slot** | **Card Detect (DET)** | **GP14** | **N/A (Not Connected)** | **GP14** |
 | **Add-On Module (U7)** | CS (Ethernet/SPI) | GP09 | GP09 | GP09 |
 | **Add-On Module (U7)** | INT (Interrupt) | GP08 | GP08 | GP08 |
 | **Audio Buzzer** | PWM Audio Signal | GP16 | GP16 | GP16 |
 | **Shared I2C Bus** | SDA (OLED / EEPROM)| GP20 | GP20 | GP20 |
 | **Shared I2C Bus** | SCL (OLED / EEPROM)| GP21 | GP21 | GP21 |
 | **Resistor Button Ladder**| ADC0 (BTN1-BTN3) | GP26 | GP26 | GP26 |
+
+### 💡 Technical Programming Notes for Cross-Board Compatibility
+
+When writing software or porting libraries from the original uCompute platform to the **uCompute Junior**, you can use the following MicroPython patterns to handle the hardware differences seamlessly:
+
+#### 1. Handling the Missing MicroSD Card Detect (`GP14`)
+Since the Junior cannot hardware-detect if a card is inserted, your boot script should dynamically adapt. Instead of checking a pin state, use a structured `try / except` block to attempt to mount the file system directly:
+
+```python
+import os
+from machine import Pin, SPI
+from sdcard import SDCard
+
+# Shared SPI & CS Configuration
+spi = SPI(1, baudrate=40000000, sck=Pin(10), mosi=Pin(11), miso=Pin(12))
+sd_cs = Pin(13, Pin.OUT)
+
+def mount_storage():
+    try:
+        # Initialize and attempt mounting
+        sd = SDCard(spi, sd_cs)
+        vfs = os.VfsFat(sd)
+        os.mount(vfs, "/sd")
+        print("Storage: MicroSD card mounted successfully.")
+        return True
+    except Exception as e:
+        # Fallback safe boot mode for Junior when no card is present
+        print("Storage: No card detected or mount failed. Booting from internal flash.")
+        return False
+```
+
+#### 2. Automatic Board Identification & Pin Mapping
+To maintain a single, unified codebase across the entire ecosystem, you can write an initialization script that sniffs the hardware profiles or handles remapped pins automatically based on custom system variables or architecture checks:
+
+```python
+import sys
+from machine import Pin
+
+# Define global system profile
+BOARD_TYPE = "JUNIOR" # Change to "STANDARD" or "UCOMPUTE2" accordingly
+
+def get_neopixel_pin():
+    if BOARD_TYPE == "JUNIOR":
+        return Pin(6, Pin.OUT) # Junior Remapped Rail
+    else:
+        return Pin(23, Pin.OUT) # Standard / uCompute2 Native Rail
+
+def set_display_backlight(state):
+    if BOARD_TYPE != "JUNIOR":
+        blk = Pin(25, Pin.OUT)
+        blk.value(state) # Turn ON/OFF or drive PWM dimming
+    else:
+        # Junior backlight is hardwired to 3V3 (Always ON)
+        pass 
+```
+
