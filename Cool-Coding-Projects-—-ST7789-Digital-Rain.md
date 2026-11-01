@@ -2,6 +2,10 @@
 
 Put your MicroPython skills to the test! This project brings the iconic Matrix falling code effect to your **uCompute** board equipped with the **ST7789 240x240 IPS display**. 
 
+## 📸 Showcase
+<img width="640" height="360" alt="digitalrain" src="https://github.com/user-attachments/assets/afc298f7-23f4-4392-b52a-78957bdcab4b" /><br>
+
+
 By leveraging the advanced performance of `framebuf2`, this script bypasses standard slow rendering to offer a rock-solid, fluid, and high-frequency animation using hardware-accelerated double buffering.
 
 ## 🧠 Hardware Subtlety & Color Patch
