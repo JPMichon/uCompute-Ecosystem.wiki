@@ -17,7 +17,7 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 *   [uCompute — User Buttons Particularities](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-User-Buttons-Particularities) — Hardware circuit of the analog resistor ladder, hardware debouncing filters, and 16-bit ADC window tables.
 *   [uCompute — ST7789 240x240 IPS Display pitfall](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-ST7789-240x240-IPS-Display-pitfall) — How to drive generic 7-pin IPS screens without a physical CS pin.
 *   [uCompute2 — NeoPixel (WS2812B) Timing & Frequency Troubleshooting](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute2-%E2%80%94-NeoPixel-(WS2812B)-Timing-&-Frequency-Troubleshooting) — Understanding the 150 MHz ARM Cortex-M33 cache pipeline constraints and running clock-compensated diagnostic sweep scripts.
-* [uCompute — ST7789 IPS Pitfall](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-ST7789-IPS-Pitfall) — Deep dive into the library to enforce SPI Mode 3 and hardware register RGB/BGR patches.
+* [uCompute — ST7789 IPS Pitfall](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-ST7789-IPS-Pitfall) — Deep dive into the library and hardware register RGB/BGR patches.
 
 ### 🔌 Software Architecture & Communication Stacks
 *   [uCompute — uComputeOS](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-uComputeOS) — Structural breakdown of the main graphical user interface runtime environment and runtime fault-tolerance layers.
