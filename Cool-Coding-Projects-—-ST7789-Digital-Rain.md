@@ -4,6 +4,20 @@ Put your MicroPython skills to the test! This project brings the iconic Matrix f
 
 By leveraging the advanced performance of `framebuf2`, this script bypasses standard slow rendering to offer a rock-solid, fluid, and high-frequency animation using hardware-accelerated double buffering.
 
+## 🧠 Hardware Subtlety & Color Patch
+
+Standard generic ST7789 displays often suffer from an inverted RGB/BGR color matrix due to manufacturing layout discrepancies. 
+
+To prevent messy software color conversion tables that slow down framebuf rendering, the customized **uCompute ST7789 driver** permanently patches this at the hardware level. By intercepting the `MADCTL (36h)` register inside the rotation matrix, the driver forces the **D3 bit to `1` (BGR encoding)**:
+
+```python
+# Hardware patched rotation matrix inside uCompute's st7789.py
+# Forces D3='1' to fix inverted IPS panel color maps seamlessly
+ROTATIONS = [0x08, 0x68, 0xc8, 0xa8] 
+```
+
+This ensures that native MicroPython standard colors like `st7789.GREEN` map perfectly out of the box without processing overhead.
+
 ## 🛠️ How It Works
 
 1. **Double Buffering:** The entire 240x240 matrix is drawn onto a RAM-allocated `bytearray` matching the 16-bit RGB565 color format (2 bytes per pixel). 
