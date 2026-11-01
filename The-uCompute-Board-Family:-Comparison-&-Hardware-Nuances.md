@@ -4,7 +4,7 @@ The **uCompute Ecosystem** shares a common hardware DNA optimized for modularity
 
 ---
 
-## 🎓 1. uCompute Junior (v1.1)
+## 🎓 1. uCompute Junior (v1.x)
 The "Bring Your Own Pico" variant. It drastically lowers the barrier to entry for hand-soldering in schools and Fablabs by eliminating bare-microchip soldering, relying instead on a pre-assembled Raspberry Pi Pico (1/2/W/2W) module mounted on female headers.
 
 Despite being a lighter variant, the Junior introduces **two major design advantages** over the rest of the family for lab testing and prototyping:
