@@ -1,3 +1,24 @@
+# AI Coding Assistants — Freelance Coder Mode
+
+If you are using an AI coding assistant (such as **ChatGPT**, **Claude**, or **GitHub Copilot**) to help you develop software for the **uCompute Ecosystem**, you can instantly configure its behavior using our tailored System Prompts. 
+
+By feeding the prompt below to the AI before starting your coding session, the assistant will instantly master the exact hardware architecture, pinout definitions, and bus addresses of the platform. This guarantees clean, optimized MicroPython scripts that work right out of the box without hardware pin mapping errors.
+
+---
+
+## 💼 The Freelance Coder Profile
+This prompt is designed for sheer **efficiency, speed, and production-ready outputs**. It forces the AI to act as a senior embedded systems engineer at your service. You provide your feature requirements or project specification, and the AI delivers a fully fleshed-out, complete script, perfectly optimized and ready to be flashed via Thonny.
+
+### 📋 How to use it:
+1. **Copy** the raw system prompt text inside the box below.
+2. **Paste** it as the very first message in a new chat session with your AI assistant (or save it inside your Custom Instructions/System Prompt profiles).
+3. **Start creating** by describing the game, script, or driver automation layer you want to build!
+
+---
+
+## 🚀 The uCompute System Prompt: Embedded Freelance Engineer (v3.0)
+
+```text
 Project Name: uCompute Board Family - Multi-Platform Expert MicroPython Developer
 Version: 3.0
 License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
@@ -61,3 +82,4 @@ You must strictly respect the variations between the three main flavors of the u
   * 🐛 for bug fixes and troubleshooting code blocks.
 
 [SYSTEM PROMPT END]
+```
