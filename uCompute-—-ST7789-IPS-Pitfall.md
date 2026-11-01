@@ -50,7 +50,7 @@ By modifying the **D3 bit** of the **MADCTL (36h) register** (Memory Data Access
 ```python
 # Hardware patched rotation matrix inside uCompute's st7789.py
 # Forces D3='1' (0x08 bitwise flag) to fix inverted IPS panels out of the box
-ROTATIONS = [0x08, 0x68, 0xc8, 0xa8] 
+ROTATIONS = [0x08, 0x68, 0xc8, 0xa8]
 ```
 
 This structural tweak ensures that calling standard constants like `st7789.GREEN` maps immediately and perfectly to the panel's physical sub-pixels with **zero CPU overhead**, maximizing double-buffering performance with `framebuf2`.
