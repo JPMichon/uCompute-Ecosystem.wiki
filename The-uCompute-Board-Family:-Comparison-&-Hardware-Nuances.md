@@ -51,8 +51,8 @@ The following lookup table establishes how specific peripherals map across the f
 
 | Peripheral / Subsystem | Function | uCompute Original | uCompute Junior | uCompute2 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Console UART** | TX / Estado LED | GP00 | GP00 | GP00 |
-| **Console UART** | RX / Estado LED | GP01 | GP01 | GP01 |
+| **Console UART** | TX / Status LED | GP00 | GP00 | GP00 |
+| **Console UART** | RX / Status LED | GP01 | GP01 | GP01 |
 | **ST7789 IPS Display**| SCL (SPI Clock) | GP02 | GP02 | GP02 |
 | **ST7789 IPS Display**| SDA (SPI MOSI) | GP03 | GP03 | GP03 |
 | **ST7789 IPS Display**| RES (Reset) | GP04 | GP04 | GP04 |
