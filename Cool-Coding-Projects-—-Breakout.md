@@ -2,6 +2,10 @@
 
 Turn your uCompute into a portable retro gaming console! This page features a complete, optimized **Breakout** (Casse-briques) game written in MicroPython. It utilizes hardware-accelerated double buffering, a custom hardware analog-button layout tracker, and piezoelectric sound effects.
 
+## 📸 Showcase
+<img width="640" height="360" alt="breakout" src="https://github.com/user-attachments/assets/6bc29d32-1d30-4bb2-97de-0a5a7acff790" />
+<br>
+
 ## 🛠️ Hardware Subtleties & Mechanics
 
 *   **ST7789 Display (SPI Mode 3):** To prevent flickering, the entire game engine draws into a local RAM buffer before sending a single block flush using `display.blit_buffer()`.
