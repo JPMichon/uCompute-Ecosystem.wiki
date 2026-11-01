@@ -8,7 +8,7 @@ This page explores how the uCompute custom ecosystem elegantly bypasses these ha
 
 ## 📜 Open Source Provenance & Custom Patch
 
-The official uCompute display driver is built directly upon the excellent work of **Russ Hughes** and his [st7789py_mpy](https://github.com) MicroPython implementation.
+The official uCompute display driver is built directly upon the excellent work of **Russ Hughes** and his [st7789py_mpy](https://github.com/russhughes/st7789py_mpy) MicroPython implementation.
 
 While the original library features extensive support for rotation and hardware scrolling, it expects standard panels with direct software-configured color spaces. To streamline performance for the uCompute community and eliminate repetitive software-side color mapping overhead, a **custom low-level hard patch** was integrated into the rotation registers.
 
