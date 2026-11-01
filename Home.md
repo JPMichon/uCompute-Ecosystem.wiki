@@ -37,11 +37,12 @@ Put your MicroPython skills to the test! This section features interactive proje
 
 ---
 
-## ✍️ A Note on Documentation
+## ✍️ A Note on Creators & Documentation
 
-As a native French speaker, I wanted to ensure this ecosystem's documentation is accessible to as many makers, teachers, and developers as possible globally. To achieve this, I collaborated with an AI assistant to help translate, refine, and structure these wiki pages into clean, professional English. 
+* **Hardware, 3D Design & Assembly:** The entire **uCompute Ecosystem**—including all schematic captures, complex multi-layer PCB layouts, and the complete 3D mechanical modeling of the *uCompute Rover*—is entirely **my own original creation**, developed without any AI assistance. Furthermore, every single prototype and revision has been completely hand-assembled, using solder masks/stencils, and physically hand-soldered by myself on the workbench without external help.
+* **Documentation & Language:** As a native French speaker, I wanted to ensure this ecosystem's documentation is accessible to as many makers, teachers, and developers as possible globally. To achieve this, I collaborated with an AI assistant solely to help translate, refine, and structure these wiki pages into clean, professional English.
 
-If you spot any linguistic quirks, typos, or areas that could be written more naturally, please feel free to contribute or open an issue! Your feedback is always welcome to help improve this project.
+If you spot any linguistic quirks, typos, or hardware documentation areas that could be written more naturally, please feel free to contribute or open a pull request! Your feedback is always welcome to help improve this project.
 
 ---
 
