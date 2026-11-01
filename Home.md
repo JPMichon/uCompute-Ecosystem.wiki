@@ -29,7 +29,7 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 
 Put your MicroPython skills to the test! This section features interactive projects, retro-games, and practical scripts optimized for the uCompute hardware specifications and modules.
 
-*   🕒 **[uCompute — NTP Analog Clock](https://github.com/JPMichon/uCompute-Ecosystem/wiki/Cool-Coding-Projets-%E2%80%94-NTP-Analog-Clock)** — Turn your board into a luxury analog clock synced via internet NTP servers using raw AT communication layers (compatible with ESP-12F or ESP-01S modules).
+*   🕒 **[uCompute — NTP Analog Clock](https://github.com/JPMichon/uCompute-Ecosystem/wiki/Cool-Coding-Projects-%E2%80%94-NTP-Analog-Clock)** — Turn your board into a luxury analog clock synced via internet NTP servers using raw AT communication layers (compatible with ESP-12F or ESP-01S modules).
 *   🕹️ **[uCompute — Retro Arcade Breakout](https://github.com/JPMichon/uCompute-Ecosystem/wiki/Cool-Coding-Projects-%E2%80%94-Breakout)** — A complete brick-breaker game leveraging hardware-accelerated double buffering, custom ADC resistor ladder input tracking, and piezoelectric sound effects.
 *   💚 **[uCompute — NeoPixel Digital Rain](https://github.com/JPMichon/uCompute-Ecosystem/wiki/Cool-Coding-Projects-%E2%80%94-ST7789-Digital-Rain)** — A procedural Matrix-style falling code animation designed for 8x8 addressable NeoPixel arrays driven through the onboard GP23 rail.
 *   🦠 **[uCompute — Cellular Automata Game of Life](https://github.com/JPMichon/uCompute-Ecosystem/wiki/Cool-Coding-Projects-%E2%80%94-Game-of-Life)** — A full-scale simulation of John Conway's mathematical cellular automation engine rendering structured matrix generations.
