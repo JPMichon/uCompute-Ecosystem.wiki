@@ -1,3 +1,19 @@
+<table border="0">
+  <tr>
+    <td width="30%" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/fea77655-a010-4d76-ba40-8e0c6be2f617" width="220" alt="uCompute Ecosystem Logo">
+    </td>
+    <td width="70%" valign="top">
+      <h2>🌐 Welcome to the uCompute Ecosystem</h2>
+      <p>
+        The <strong>uCompute Ecosystem</strong> is an autonomous, highly modular embedded development platform engineered to bridge the gap between classic retro-computing principles and modern microcontroller architectures. 
+      </p>
+      <p>
+        Powered by standard <strong>MicroPython</strong>, this centralized documentation hub serves as an umbrella architecture guides, cross-platform communication stacks, and educational hardware nuances shared across all official board iterations and sub-projects.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## 🐙 Mapping the Ecosystem & Repositories
 
