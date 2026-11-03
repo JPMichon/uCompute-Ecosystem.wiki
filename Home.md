@@ -1,5 +1,5 @@
 
-## 🌐 Mapping the Ecosystem & Repositories
+## 🐙 Mapping the Ecosystem & Repositories
 
 The **uCompute Wiki** serves as the overarching documentation umbrella for the entire hardware and software ecosystem. While architectural principles, communication stacks, and step-by-step guides are synchronized here, each specific hardware variant and sub-project maintains its own dedicated GitHub repository containing Gerber fabrication files, Bills of Materials (BOM), and native test codes:
 
