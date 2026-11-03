@@ -25,6 +25,7 @@ This hub compiles comprehensive hardware and software guidelines, structured int
 *   [uCompute — uComputeOS](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-uComputeOS) — Structural breakdown of the main graphical user interface runtime environment and runtime fault-tolerance layers.
 *   [uCompute — Emulating a TTY Terminal](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-Emulating-a-TTY-Terminal) — Algorithmic explanation of the rolling log buffer (FIFO) and an object-oriented MicroPython class for scrolling SSD1306 displays.
 *   [uCompute — Cross-Platform nRF24L01 Communication](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-Cross%E2%80%90Platform-nRF24L01-Communication) — Resolving the library discrepancies between MicroPython (Pico) and `pyrf24` (Raspberry Pi).
+*   [uCompute — LoRa Multi-Tool Diagnostic](https://github.com/JPMichon/uCompute-Ecosystem/wiki/uCompute-%E2%80%94-LORA-Module) — Turn your handheld board into a portable RF diagnostic tool complete with a real-time graphical RSSI spectral histogram and a reliable dual-node ping framework.
 
 
 ### 🚀 Cool Coding Projects (Community & Showcase)
