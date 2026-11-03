@@ -15,6 +15,11 @@ For a thorough, comprehensive introduction to LoRa physics, link budgets, and re
 Specifically, his tutorial video [LoRa / LoRaWAN De-Mystified](https://www.youtube.com/watch?v=hMOwbNUpDQA) provides an incredible breakdown of how narrow bandwidth allows low-power devices to bridge extreme distances, alongside a real-world look at duty cycle regulations.
 
 ---
+
+### 📚 Open-Source Library Credit & Origin
+The firmware relies on the excellent open-source library **ulora**, an administrative and high-performance MicroPython port designed for SX127x/RFM9x LoRa transceivers. We would like to give full credit to its original creator, [Martyn Wheeler](https://github.com/martynwheeler/u-lora/), for developing this robust, lightweight, and incredibly reliable communication stack that makes complex hardware interactions seamless on MicroPython architectures.
+
+---
 ## 🔌 Hardware Architecture & Pinout Cleverness
 
 A defining architectural feature of the uCompute expansion ecosystem is its standardized rear dual-row communication socket. The mechanical and electrical footprint of the LoRa add-on board is entirely based on the **W5500 Ethernet module pinout standard**. 
