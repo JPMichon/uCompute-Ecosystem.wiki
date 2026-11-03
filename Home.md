@@ -1,7 +1,4 @@
 
-> 💡 **Important Note for Makers & Educators:** 
-> The **uCompute Ecosystem** is a user-friendly wrapper built on standard **MicroPython**, meaning all documentation, tips, and tricks can be apply directly to any **standard Raspberry Pi Pico board**.
-
 ## 🌐 Mapping the Ecosystem & Repositories
 
 The **uCompute Wiki** serves as the overarching documentation umbrella for the entire hardware and software ecosystem. While architectural principles, communication stacks, and step-by-step guides are synchronized here, each specific hardware variant and sub-project maintains its own dedicated GitHub repository containing Gerber fabrication files, Bills of Materials (BOM), and native test codes:
@@ -10,6 +7,9 @@ The **uCompute Wiki** serves as the overarching documentation umbrella for the e
 *   🚀 **[Next-Gen RP2350 uCompute2](https://github.com/JPMichon/RP2350_uCompute2)**: The hardware evolution tracking the Raspberry Pi Pico 2 architecture, leveraging enhanced IO capabilities and the dual ARM Cortex-M33 pipeline.
 *   🎓 **[uCompute Junior (uComputeJr)](https://github.com/JPMichon/uComputeJr)**: The educational, cost-effective "Bring Your Own Pico" edition tailored for schools and Fablabs, leveraging hand-solderable 0805 components.
 *   🤖 **[uCompute Rover](https://github.com/JPMichon/uCompute_Rover)**: The modular 4WD mobile robotics platform integrating power routing, sensor matrices (GPS, Sonar, ToF), and autonomous navigation scripts.
+
+> 💡 **Important Note for Makers & Educators:** 
+> The **uCompute Ecosystem** is a user-friendly wrapper built on standard **MicroPython**, meaning all documentation, tips, and tricks can be apply directly to any **standard Raspberry Pi Pico board**.
 
 ---
 
