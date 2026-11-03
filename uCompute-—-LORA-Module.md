@@ -1,4 +1,4 @@
-# uCompute — LoRa RFM95W Multi-Tool Diagnostic
+# LoRa Multi-Tool Diagnostic
 
 The **uCompute LoRa RFM95W Extension Module** adds long-range, low-power sub-GHz radio communication to the uCompute ecosystem. To make hardware diagnostics and field deployment as seamless as possible, this page hosts a dual-mode firmware tool capable of performing bidirectional data transmission integrity testing and real-time spectrum scanning.
 
